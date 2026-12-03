@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1248 483" width="1248" height="483" role="img" aria-label="zszdsze" class="metro-map" data-theme="classic">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1461 483" width="1461" height="483" role="img" aria-label="zszdsze" class="metro-map" data-theme="classic">
 <title>zszdsze</title>
 <desc>Open-source AI tools you can see · 看得见的 AI 工具</desc>
-<metadata id="metro-source" data-generator="metro-anything 0.2.0"><![CDATA[# zszdsze
+<metadata id="metro-source" data-generator="metro-anything 0.3.0"><![CDATA[# zszdsze
 > Open-source AI tools you can see · 看得见的 AI 工具
 
 ## Agent Skills [red] | For Claude Code, Codex, Cursor, Gemini CLI
@@ -10,7 +10,8 @@
 - Cursor @4,1
 - metro-anything @8,3 [major] | turn anything into a subway map
 - periodic-anything @12,3 [major] | turn anything into a periodic table
-- Next skill @16,3 [planned] | coming soon
+- iceberg-anything @16,3 [major] | turn anything into an iceberg chart
+- Next skill @20,3 [planned] | coming soon
 
 ## Visualization [blue] | Pictures that explain things
 - SVG @0,5
@@ -18,6 +19,7 @@
 - Maps @4,5
 - metro-anything
 - periodic-anything
+- iceberg-anything
 - Next skill
 
 legend: none
@@ -37,29 +39,30 @@ credit: off
 .metro-map .ft{font-size:11px;fill:#6F7079;}
 .metro-map .ln,.metro-map .cs{fill:none;stroke-linecap:round;stroke-linejoin:round;}
 </style>
-<rect width="1248" height="483" fill="#FFFFFF"/>
+<rect width="1461" height="483" fill="#FFFFFF"/>
 <g transform="translate(93.8,124.3)">
 <g class="lines">
 <g class="line" data-line="0"><title>Agent Skills · For Claude Code, Codex, Cursor, Gemini CLI</title>
-<path class="cs" d="M0,64 L128,64 L256,64 L308.1,64 A28.8 28.8 0 0 1 328.4,72.4 L439.6,183.6 A28.8 28.8 0 0 0 459.9,192 L512,192 L512,186.5 L768,186.5" stroke="#FFFFFF" stroke-width="12.8"/>
-<path class="cs" d="M768,186.5 L1024,186.5" stroke="#FFFFFF" stroke-width="12.8"/>
-<path class="ln" d="M0,64 L128,64 L256,64 L308.1,64 A28.8 28.8 0 0 1 328.4,72.4 L439.6,183.6 A28.8 28.8 0 0 0 459.9,192 L512,192 L512,186.5 L768,186.5" stroke="#E1251B" stroke-width="8.5"/>
-<path class="ln" d="M768,186.5 L1024,186.5" stroke="#E1251B" stroke-width="8.5" stroke-dasharray="7.7 17"/>
+<path class="cs" d="M0,64 L128,64 L256,64 L308.1,64 A28.8 28.8 0 0 1 328.4,72.4 L439.6,183.6 A28.8 28.8 0 0 0 459.9,192 L512,192 L512,186.5 L768,186.5 L1024,186.5" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="cs" d="M1024,186.5 L1280,186.5" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M0,64 L128,64 L256,64 L308.1,64 A28.8 28.8 0 0 1 328.4,72.4 L439.6,183.6 A28.8 28.8 0 0 0 459.9,192 L512,192 L512,186.5 L768,186.5 L1024,186.5" stroke="#E1251B" stroke-width="8.5"/>
+<path class="ln" d="M1024,186.5 L1280,186.5" stroke="#E1251B" stroke-width="8.5" stroke-dasharray="7.7 17"/>
 </g>
 <g class="line" data-line="1"><title>Visualization · Pictures that explain things</title>
-<path class="cs" d="M0,320 L128,320 L256,320 L372.1,320 A28.8 28.8 0 0 0 392.4,311.6 L501.7,202.3 A16.4 16.4 0 0 1 513.3,197.5 L768,197.5" stroke="#FFFFFF" stroke-width="12.8"/>
-<path class="cs" d="M768,197.5 L1024,197.5" stroke="#FFFFFF" stroke-width="12.8"/>
-<path class="ln" d="M0,320 L128,320 L256,320 L372.1,320 A28.8 28.8 0 0 0 392.4,311.6 L501.7,202.3 A16.4 16.4 0 0 1 513.3,197.5 L768,197.5" stroke="#0F62C9" stroke-width="8.5"/>
-<path class="ln" d="M768,197.5 L1024,197.5" stroke="#0F62C9" stroke-width="8.5" stroke-dasharray="7.7 17"/>
+<path class="cs" d="M0,320 L128,320 L256,320 L372.1,320 A28.8 28.8 0 0 0 392.4,311.6 L501.7,202.3 A16.4 16.4 0 0 1 513.3,197.5 L768,197.5 L1024,197.5" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="cs" d="M1024,197.5 L1280,197.5" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M0,320 L128,320 L256,320 L372.1,320 A28.8 28.8 0 0 0 392.4,311.6 L501.7,202.3 A16.4 16.4 0 0 1 513.3,197.5 L768,197.5 L1024,197.5" stroke="#0F62C9" stroke-width="8.5"/>
+<path class="ln" d="M1024,197.5 L1280,197.5" stroke="#0F62C9" stroke-width="8.5" stroke-dasharray="7.7 17"/>
 </g>
 </g>
 <g class="stations">
 <circle class="stn" data-lines="0" cx="0" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Claude Code</title></circle>
 <circle class="stn" data-lines="0" cx="128" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Codex</title></circle>
 <circle class="stn" data-lines="0" cx="256" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Cursor</title></circle>
-<circle class="stn" data-lines="0 1" cx="510.2" cy="192" r="15.2" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>metro-anything · turn anything into a subway map</title></circle>
-<path class="stn" data-lines="0 1" d="M759.4,186.5 L759.4,197.5 A8.6 8.6 0 0 0 776.6,197.5 L776.6,186.5 A8.6 8.6 0 0 0 759.4,186.5 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>periodic-anything · turn anything into a periodic table</title></path>
-<path class="stn" data-lines="0 1" d="M1016.9,186.5 L1016.9,197.5 A7.1 7.1 0 0 0 1031.1,197.5 L1031.1,186.5 A7.1 7.1 0 0 0 1016.9,186.5 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1" stroke-dasharray="4.7 3.8"><title>Next skill · coming soon</title></path>
+<circle class="stn" data-lines="0 1" cx="509.2" cy="192" r="15.5" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>metro-anything · turn anything into a subway map</title></circle>
+<circle class="stn" data-lines="0 1" cx="768" cy="192" r="14.8" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>periodic-anything · turn anything into a periodic table</title></circle>
+<circle class="stn" data-lines="0 1" cx="1024" cy="192" r="14.8" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>iceberg-anything · turn anything into an iceberg chart</title></circle>
+<path class="stn" data-lines="0 1" d="M1272.9,186.5 L1272.9,197.5 A7.1 7.1 0 0 0 1287.1,197.5 L1287.1,186.5 A7.1 7.1 0 0 0 1272.9,186.5 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1" stroke-dasharray="4.7 3.8"><title>Next skill · coming soon</title></path>
 <circle class="stn" data-lines="1" cx="0" cy="320" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>SVG</title></circle>
 <circle class="stn" data-lines="1" cx="128" cy="320" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Diagrams</title></circle>
 <circle class="stn" data-lines="1" cx="256" cy="320" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Maps</title></circle>
@@ -68,9 +71,10 @@ credit: off
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="0" y="47.9">Claude Code</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="128" y="47.9">Codex</tspan></text>
 <text class="lbl" data-lines="0" text-anchor="middle"><tspan x="256" y="47.9">Cursor</tspan></text>
-<text class="lbl" data-lines="0 1" text-anchor="start"><tspan x="525" y="158.2" class="b" font-size="15.4">metro-anything</tspan><tspan class="nt" x="525" y="174.7">turn anything into a subway map</tspan></text>
-<text class="lbl" data-lines="0 1" text-anchor="start"><tspan x="780.9" y="154.7" class="b" font-size="15.4">periodic-anything</tspan><tspan class="nt" x="780.9" y="171.1">turn anything into a periodic table</tspan></text>
-<text class="lbl" data-lines="0 1" text-anchor="start"><tspan x="1035.5" y="156.5" class="b">Next skill</tspan><tspan class="nt" x="1035.5" y="172.6">coming soon</tspan></text>
+<text class="lbl" data-lines="0 1" text-anchor="start"><tspan x="524.3" y="158.1" class="b" font-size="15.4">metro-anything</tspan><tspan class="nt" x="524.3" y="174.5">turn anything into a subway map</tspan></text>
+<text class="lbl" data-lines="0 1" text-anchor="start"><tspan x="782.6" y="158.5" class="b" font-size="15.4">periodic-anything</tspan><tspan class="nt" x="782.6" y="175">turn anything into a periodic table</tspan></text>
+<text class="lbl" data-lines="0 1" text-anchor="start"><tspan x="1038.6" y="158.5" class="b" font-size="15.4">iceberg-anything</tspan><tspan class="nt" x="1038.6" y="175">turn anything into an iceberg chart</tspan></text>
+<text class="lbl" data-lines="0 1" text-anchor="middle"><tspan x="1280" y="154.2" class="b">Next skill</tspan><tspan class="nt" x="1280" y="170.3">coming soon</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="0" y="303.9">SVG</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="128" y="303.9">Diagrams</tspan></text>
 <text class="lbl" data-lines="1" text-anchor="middle"><tspan x="256" y="303.9">Maps</tspan></text>

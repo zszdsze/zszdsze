@@ -7,7 +7,8 @@
 - Cursor @4,1
 - metro-anything @8,3 [major] | turn anything into a subway map
 - periodic-anything @12,3 [major] | turn anything into a periodic table
-- Next skill @16,3 [planned] | coming soon
+- iceberg-anything @16,3 [major] | turn anything into an iceberg chart
+- Next skill @20,3 [planned] | coming soon
 
 ## Visualization [blue] | Pictures that explain things
 - SVG @0,5
@@ -15,6 +16,7 @@
 - Maps @4,5
 - metro-anything
 - periodic-anything
+- iceberg-anything
 - Next skill
 
 legend: none

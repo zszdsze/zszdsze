@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-map-dark.png">
-  <img src="assets/profile-map.png" width="720" alt="A small subway map. The Agent Skills line (Claude Code, Codex, Cursor) and the Visualization line (SVG, Diagrams, Maps) meet at the metro-anything interchange, run together to periodic-anything, then continue as dashed planned track to a station called Next skill.">
+  <img src="assets/profile-map.png" alt="A small subway map. The Agent Skills line (Claude Code, Codex, Cursor) and the Visualization line (SVG, Diagrams, Maps) meet at the metro-anything interchange, run together through periodic-anything and iceberg-anything, then continue as dashed planned track to a station called Next skill.">
 </picture>
 
 I build open-source **AI tools you can see**: agent skills for Claude Code, Codex, Cursor and Gemini CLI that turn messy things into clear pictures.
@@ -23,4 +23,12 @@ Turn anything into a periodic table: AI concepts, tool stacks, courses, teams an
 
 [Live playground](https://zszdsze.github.io/periodic-anything/) · Install: `npx skills add zszdsze/periodic-anything`
 
-<sub>The map at the top of this page was drawn with metro-anything from <a href="assets/profile-map.metro">18 lines of text</a>.</sub>
+### 🧊 [iceberg-anything](https://github.com/zszdsze/iceberg-anything)
+
+Turn anything into an iceberg chart: what everyone knows on the tip, the deep cuts in the abyss, and an explanation and a source for every item. 万物皆可画成冰山图。
+
+<a href="https://github.com/zszdsze/iceberg-anything"><img src="https://raw.githubusercontent.com/zszdsze/iceberg-anything/main/examples/llm.webp" width="720" alt="The LLM Iceberg: from ChatGPT and hallucinations on the tip down to SolidGoldMagikarp, Golden Gate Claude and alignment faking in the abyss, made with iceberg-anything."></a>
+
+[Live playground](https://zszdsze.github.io/iceberg-anything/) · Install: `npx skills add zszdsze/iceberg-anything`
+
+<sub>The map at the top of this page was drawn with metro-anything from <a href="assets/profile-map.metro">20 lines of text</a>.</sub>
