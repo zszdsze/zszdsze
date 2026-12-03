@@ -1,0 +1,19 @@
+# zszdsze
+> Open-source AI tools you can see · 看得见的 AI 工具
+
+## Agent Skills [red] | For Claude Code, Codex, Cursor, Gemini CLI
+- Claude Code @0,1
+- Codex @3,1
+- Cursor @6,1
+- metro-anything @10,3 [major] | turn anything into a subway map
+- Next skill @14,3 [planned] | coming soon
+
+## Visualization [blue] | Pictures that explain things
+- SVG @0,5
+- Diagrams @3,5
+- Maps @6,5
+- metro-anything
+- Next skill
+
+legend: none
+credit: off

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 483" width="1120" height="483" role="img" aria-label="zszdsze" class="metro-map" data-theme="classic">
+<title>zszdsze</title>
+<desc>Open-source AI tools you can see · 看得见的 AI 工具</desc>
+<metadata id="metro-source" data-generator="metro-anything 0.1.0"><![CDATA[# zszdsze
+> Open-source AI tools you can see · 看得见的 AI 工具
+
+## Agent Skills [red] | For Claude Code, Codex, Cursor, Gemini CLI
+- Claude Code @0,1
+- Codex @3,1
+- Cursor @6,1
+- metro-anything @10,3 [major] | turn anything into a subway map
+- Next skill @14,3 [planned] | coming soon
+
+## Visualization [blue] | Pictures that explain things
+- SVG @0,5
+- Diagrams @3,5
+- Maps @6,5
+- metro-anything
+- Next skill
+
+legend: none
+credit: off
+]]></metadata>
+<style>
+.metro-map text{font-family:"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;}
+.metro-map .lbl{font-size:14px;font-weight:500;fill:#1B1B1F;paint-order:stroke;stroke:#FFFFFF;stroke-width:3.9px;stroke-linejoin:round;}
+.metro-map .lbl .b{font-weight:700;}
+.metro-map .lbl .nt{font-size:11px;font-weight:400;fill:#6F7079;}
+.metro-map .ttl{font-family:"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;font-size:33px;font-weight:700;fill:#1B1B1F;letter-spacing:-0.01em;}
+.metro-map .sub{font-size:16px;fill:#6F7079;}
+.metro-map .lg{font-size:14px;font-weight:600;fill:#1B1B1F;}
+.metro-map .lgd{font-size:11px;fill:#6F7079;}
+.metro-map .zn{font-size:10.9px;font-weight:700;letter-spacing:0.08em;fill:#8A8C94;}
+.metro-map .rv{font-size:12.6px;font-style:italic;fill:#6A97BC;letter-spacing:0.12em;}
+.metro-map .ft{font-size:11px;fill:#6F7079;}
+.metro-map .ln,.metro-map .cs{fill:none;stroke-linecap:round;stroke-linejoin:round;}
+</style>
+<rect width="1120" height="483" fill="#FFFFFF"/>
+<g transform="translate(93.8,124.3)">
+<g class="lines">
+<g class="line" data-line="0"><title>Agent Skills · For Claude Code, Codex, Cursor, Gemini CLI</title>
+<path class="cs" d="M0,64 L192,64 L384,64 L436.1,64 A28.8 28.8 0 0 1 456.4,72.4 L567.6,183.6 A28.8 28.8 0 0 0 587.9,192 L640,192" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="cs" d="M640,192 L640,186.5 L896,186.5" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M0,64 L192,64 L384,64 L436.1,64 A28.8 28.8 0 0 1 456.4,72.4 L567.6,183.6 A28.8 28.8 0 0 0 587.9,192 L640,192" stroke="#E1251B" stroke-width="8.5"/>
+<path class="ln" d="M640,192 L640,186.5 L896,186.5" stroke="#E1251B" stroke-width="8.5" stroke-dasharray="7.7 17"/>
+</g>
+<g class="line" data-line="1"><title>Visualization · Pictures that explain things</title>
+<path class="cs" d="M0,320 L192,320 L384,320 L500.1,320 A28.8 28.8 0 0 0 520.4,311.6 L634.5,197.5" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="cs" d="M634.5,197.5 L896,197.5" stroke="#FFFFFF" stroke-width="12.8"/>
+<path class="ln" d="M0,320 L192,320 L384,320 L500.1,320 A28.8 28.8 0 0 0 520.4,311.6 L634.5,197.5" stroke="#0F62C9" stroke-width="8.5"/>
+<path class="ln" d="M634.5,197.5 L896,197.5" stroke="#0F62C9" stroke-width="8.5" stroke-dasharray="7.7 17"/>
+</g>
+</g>
+<g class="stations">
+<circle class="stn" data-lines="0" cx="0" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Claude Code</title></circle>
+<circle class="stn" data-lines="0" cx="192" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Codex</title></circle>
+<circle class="stn" data-lines="0" cx="384" cy="64" r="5.4" fill="#FFFFFF" stroke="#E1251B" stroke-width="3.6"><title>Cursor</title></circle>
+<circle class="stn" data-lines="0 1" cx="638.2" cy="192" r="15.2" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1"><title>metro-anything · turn anything into a subway map</title></circle>
+<path class="stn" data-lines="0 1" d="M888.9,186.5 L888.9,197.5 A7.1 7.1 0 0 0 903.1,197.5 L903.1,186.5 A7.1 7.1 0 0 0 888.9,186.5 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3.1" stroke-dasharray="4.7 3.8"><title>Next skill · coming soon</title></path>
+<circle class="stn" data-lines="1" cx="0" cy="320" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>SVG</title></circle>
+<circle class="stn" data-lines="1" cx="192" cy="320" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Diagrams</title></circle>
+<circle class="stn" data-lines="1" cx="384" cy="320" r="5.4" fill="#FFFFFF" stroke="#0F62C9" stroke-width="3.6"><title>Maps</title></circle>
+</g>
+<g class="labels">
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="0" y="47.9">Claude Code</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="192" y="47.9">Codex</tspan></text>
+<text class="lbl" data-lines="0" text-anchor="middle"><tspan x="384" y="47.9">Cursor</tspan></text>
+<text class="lbl" data-lines="0 1" text-anchor="start"><tspan x="653" y="158.2" class="b" font-size="15.4">metro-anything</tspan><tspan class="nt" x="653" y="174.7">turn anything into a subway map</tspan></text>
+<text class="lbl" data-lines="0 1" text-anchor="start"><tspan x="907.5" y="156.5" class="b">Next skill</tspan><tspan class="nt" x="907.5" y="172.6">coming soon</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="0" y="303.9">SVG</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="192" y="303.9">Diagrams</tspan></text>
+<text class="lbl" data-lines="1" text-anchor="middle"><tspan x="384" y="303.9">Maps</tspan></text>
+</g>
+</g>
+<g class="head">
+<text class="ttl" x="54" y="85.4">zszdsze</text>
+<text class="sub" x="54" y="119.4">Open-source AI tools you can see · 看得见的 AI 工具</text>
+</g>
+</svg>
