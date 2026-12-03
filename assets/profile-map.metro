@@ -3,16 +3,18 @@
 
 ## Agent Skills [red] | For Claude Code, Codex, Cursor, Gemini CLI
 - Claude Code @0,1
-- Codex @3,1
-- Cursor @6,1
-- metro-anything @10,3 [major] | turn anything into a subway map
-- Next skill @14,3 [planned] | coming soon
+- Codex @2,1
+- Cursor @4,1
+- metro-anything @8,3 [major] | turn anything into a subway map
+- periodic-anything @12,3 [major] | turn anything into a periodic table
+- Next skill @16,3 [planned] | coming soon
 
 ## Visualization [blue] | Pictures that explain things
 - SVG @0,5
-- Diagrams @3,5
-- Maps @6,5
+- Diagrams @2,5
+- Maps @4,5
 - metro-anything
+- periodic-anything
 - Next skill
 
 legend: none
