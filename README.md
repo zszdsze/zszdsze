@@ -7,6 +7,8 @@ I build open-source **AI tools you can see**: agent skills for Claude Code, Code
 
 我做**看得见的 AI 工具**：给 AI 编程助手用的开源 Skill，把复杂的东西画成一眼就懂的图。
 
+🌐 **[zszdsze.github.io](https://zszdsze.github.io/)**: all three tools, their playgrounds and a gallery of every example on one page. 三个工具、在线编辑器和全部作品，都在这一页。
+
 ### 🚇 [metro-anything](https://github.com/zszdsze/metro-anything)
 
 Turn anything into a subway map: learning paths, codebases, roadmaps, histories and stories. 万物皆可画成地铁图。
