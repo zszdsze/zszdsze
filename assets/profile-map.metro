@@ -9,7 +9,8 @@
 - periodic-anything @12,3 [major] | turn anything into a periodic table
 - iceberg-anything @16,3 [major] | turn anything into an iceberg chart
 - tierlist-anything @20,3 [major] | turn anything into a tier list
-- Next skill @24,3 [planned] | coming soon
+- alignment-chart-anything @24,3 [major] | turn anything into an alignment chart
+- Next skill @29,3 [planned] | coming soon
 
 ## Visualization [blue] | Pictures that explain things
 - SVG @0,5
@@ -19,6 +20,7 @@
 - periodic-anything
 - iceberg-anything
 - tierlist-anything
+- alignment-chart-anything
 - Next skill
 
 legend: none
