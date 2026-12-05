@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-map-dark.png">
-  <img src="assets/profile-map.png" alt="A small subway map. The Agent Skills line (Claude Code, Codex, Cursor) and the Visualization line (SVG, Diagrams, Maps) meet at the metro-anything interchange, run together through periodic-anything and iceberg-anything, then continue as dashed planned track to a station called Next skill.">
+  <img src="assets/profile-map.png" alt="A small subway map. The Agent Skills line (Claude Code, Codex, Cursor) and the Visualization line (SVG, Diagrams, Maps) meet at the metro-anything interchange, run together through periodic-anything, iceberg-anything and tierlist-anything, then continue as dashed planned track to a station called Next skill.">
 </picture>
 
 I build open-source **AI tools you can see**: agent skills for Claude Code, Codex, Cursor and Gemini CLI that turn messy things into clear pictures.
@@ -33,4 +33,12 @@ Turn anything into an iceberg chart: what everyone knows on the tip, the deep cu
 
 [Live playground](https://zszdsze.github.io/iceberg-anything/) · Install: `npx skills add zszdsze/iceberg-anything`
 
-<sub>The map at the top of this page was drawn with metro-anything from <a href="assets/profile-map.metro">20 lines of text</a>.</sub>
+### 🏆 [tierlist-anything](https://github.com/zszdsze/tierlist-anything)
+
+Turn anything into a tier list: ranked from S to D, a reason for every pick, and tiles readers can drag to re-rank and share. 万物皆可排成从夯到拉。
+
+<a href="https://github.com/zszdsze/tierlist-anything"><img src="https://raw.githubusercontent.com/zszdsze/tierlist-anything/main/examples/claude-code.webp" width="720" alt="The Claude Code Features Tier List, made with tierlist-anything."></a>
+
+[Live playground](https://zszdsze.github.io/tierlist-anything/) · Install: `npx skills add zszdsze/tierlist-anything`
+
+<sub>The map at the top of this page was drawn with metro-anything from <a href="assets/profile-map.metro">22 lines of text</a>.</sub>
